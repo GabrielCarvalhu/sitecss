@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Reserva - Estacionamento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Cadastro de Reserva de Vaga</h1>
+    <form id="reservaForm">
+      <label>Placa do veículo:
+        <input type="text" id="placa" required maxlength="8" placeholder="ABC-1234">
+      </label>
+      <label>Nome do proprietário:
+        <input type="text" id="proprietario" required>
+      </label>
+      <label>Nº do apartamento:
+        <input type="number" id="apartamento" required min="1">
+      </label>
+      <label>Bloco do apartamento:
+        <input type="text" id="bloco" required maxlength="2">
+      </label>
+      <label>Modelo do veículo:
+        <input type="text" id="modelo" required>
+      </label>
+      <label>Cor do veículo:
+        <input type="text" id="cor" required>
+      </label>
+      <label>Nº da vaga:
+        <select id="vaga" required></select>
+      </label>
+      <button type="submit">Salvar Reserva</button>
+    </form>
+    <a href="listar.html">Ir para listagem de vagas</a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
